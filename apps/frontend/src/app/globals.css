@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --primary: 224 76% 33%;     /* #1E3A8A Deep Blue */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 245 75% 59%;   /* #4F46E5 Indigo */
+    --secondary-foreground: 0 0% 100%;
+    --success: 160 84% 39%;     /* #10B981 Emerald Green */
+    --success-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 224 76% 33%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  /* Requirement 28.5: touch targets */
+  button, [role="button"], input, select, a {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}

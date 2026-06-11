@@ -1,0 +1,16 @@
+node_modules
+.next
+dist
+build
+*.env
+.env.*
+!.env.example
+coverage
+.nyc_output
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+*.log
+
+# JWT keys (local dev only - production uses KMS)
+apps/backend/keys/
